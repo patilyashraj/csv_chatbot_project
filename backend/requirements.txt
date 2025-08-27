@@ -1,0 +1,8 @@
+Flask
+Flask-CORS
+python-dotenv
+Flask-SQLAlchemy
+PyJWT
+pandas
+matplotlib
+seaborn

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV Analysis Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSV Analysis Chatbot</h1>
+        <div class="auth-section">
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button id="signup-btn">Sign Up</button>
+            <button id="login-btn">Log In</button>
+        </div>
+        <div class="chat-section" style="display:none;">
+            <div class="sidebar">
+                <button id="new-chat-btn">+ New Chat</button>
+                <div class="session-list" id="session-list">
+                    <!-- Chat sessions will be loaded here -->
+                </div>
+            </div>
+            <div class="main-chat-content">
+                <input type="file" id="csv-upload" accept=".csv">
+                <button id="upload-btn">Upload CSV</button>
+                <div class="chat-window" id="chat-window">
+                    <!-- Chat messages will appear here -->
+                </div>
+                <input type="text" id="user-input" placeholder="Ask a question about your CSV...">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
